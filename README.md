@@ -8,12 +8,12 @@
 
 ### 🛠 Skills & Technologies
 
-- [cite_start]**Programming Languages:** Python, Java, Javascript.
-- [cite_start]**Web & API Frameworks:** Node.js, Express.js, FastAPI, ReactJS, Vite, Tailwind CSS.
-- [cite_start]**Machine Learning:** PyTorch, Scikit-learn, Pandas, NumPy (Focusing on EDA and Data Processing).
-- [cite_start]**Databases:** PostgreSQL, MySQL, Sequelize ORM.
-- [cite_start]**DevTools:** Git, GitHub, Postman, Cloudinary.
-- [cite_start]**Languages:** English (Technical documentation & basic communication).
+- [cite_start]**Programming Languages:** Python, Java, Javascript[cite: 15].
+- [cite_start]**Web & API Frameworks:** Node.js, Express.js, FastAPI, ReactJS, Vite, Tailwind CSS[cite: 15].
+- [cite_start]**Machine Learning:** PyTorch, Scikit-learn, Pandas, NumPy (Focusing on EDA and Data Processing)[cite: 15].
+- [cite_start]**Databases:** PostgreSQL, MySQL, Sequelize ORM[cite: 15].
+- [cite_start]**DevTools:** Git, GitHub, Postman, Cloudinary[cite: 15].
+- [cite_start]**Languages:** English (Technical documentation & basic communication)[cite: 15].
 
 ---
 
@@ -30,10 +30,12 @@
 
 ---
 
-### 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Lloyd2103&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Lloyd2103&layout=compact&theme=tokyonight)
+### 🛠 Tech Stack Badges (Thay thế cho Stats bị lỗi)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
 ---
 
@@ -41,8 +43,8 @@
 
 - [cite_start]**Location:** Tay Ninh Province, Vietnam 🇻🇳 [cite: 2]
 - [cite_start]**Email:** [tranhuynhduc.2103@gmail.com](mailto:tranhuynhduc.2103@gmail.com) [cite: 2]
-- **Academic Email:** [duc.tran2302337@std.ttu.edu.vn](mailto:duc.tran2302337@std.ttu.edu.vn)
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) (Hãy thay link thật của bạn vào đây)
+- **Academic Email:** duc.tran2302337@std.ttu.edu.vn
+- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 
 ---
 [cite_start]*"Dedicated to learning quickly and solving complex problems through clean code."* [cite: 6, 13]
