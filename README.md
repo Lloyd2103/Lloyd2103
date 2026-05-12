@@ -1,28 +1,32 @@
 # Hi there, I'm Trần Huỳnh Đức 👋 (Lloyd2103)
 
-### 🚀 Software Engineering Student | Tan Tao University
+### 🚀 Computer Science Student | Tan Tao University (GPA: 3.3/4.0)
 
-I am a passionate student from Tan Tao University, focusing on building practical applications and exploring new technologies. I love turning complex problems into simple, beautiful, and intuitive designs.
-
----
-
-### 💻 Technologies & Tools
-
-- **Languages:** Java, JavaScript, TypeScript, Python (Jupyter Notebook)
-- **Web Development:** React, Node.js, HTML5, CSS3
-- **Tools:** Git & GitHub, VS Code, Docker
-- **Current Interests:** Data Visualization, Machine Learning, and Web Security
+[cite_start]I am a dedicated Computer Science student with a solid foundation in software development and a strong focus on integrating **Machine Learning** models into production-ready applications[cite: 5, 7, 11]. [cite_start]I am passionate about optimizing data pipelines and building scalable full-stack systems[cite: 7, 13].
 
 ---
 
-### 📂 Featured Projects
+### 🛠 Skills & Technologies
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Dating App](https://github.com/Lloyd2103/datingapp)** | A social application for connecting people. | Java |
-| **[Store Management Systems](https://github.com/Lloyd2103/StoreManagementSystems)** | Efficient inventory and sales tracking solution. | JavaScript |
-| **[Data Visualization](https://github.com/Lloyd2103/CS441V_DataVisualization)** | Academic project focused on analyzing and visualizing complex data sets. | Jupyter Notebook |
-| **[Online Auction System](https://github.com/Lloyd2103/OnlineAuctionSystem)** | Real-time bidding platform for online auctions. | TypeScript |
+- [cite_start]**Programming Languages:** Python, Java, Javascript.
+- [cite_start]**Web & API Frameworks:** Node.js, Express.js, FastAPI, ReactJS, Vite, Tailwind CSS.
+- [cite_start]**Machine Learning:** PyTorch, Scikit-learn, Pandas, NumPy (Focusing on EDA and Data Processing).
+- [cite_start]**Databases:** PostgreSQL, MySQL, Sequelize ORM.
+- [cite_start]**DevTools:** Git, GitHub, Postman, Cloudinary.
+- [cite_start]**Languages:** English (Technical documentation & basic communication).
+
+---
+
+### 📂 Featured Project
+
+#### [cite_start]**[Online Auction System](https://github.com/Lloyd2103/OnlineAuctionSystem) (Real-time Bidding Platform)** [cite: 17, 21]
+[cite_start]*Jan 2026 – Apr 2026* [cite: 23]
+
+[cite_start]A full-stack web application that allows users to list items, participate in live bidding, and manage transactions[cite: 24].
+- [cite_start]**Real-time:** Integrated **Socket.io** for instantaneous bidding updates[cite: 31, 32].
+- [cite_start]**Automation:** Used **Node-cron** to manage auction lifecycles (opening/closing) automatically[cite: 35].
+- [cite_start]**Security:** Implemented **JWT** authentication and Role-Based Access Control (RBAC)[cite: 29].
+- [cite_start]**Tech Stack:** Node.js, ReactJS, PostgreSQL, Sequelize, Zustand, Cloudinary[cite: 18, 19].
 
 ---
 
@@ -33,11 +37,12 @@ I am a passionate student from Tan Tao University, focusing on building practica
 
 ---
 
-### 📫 How to reach me
+### 📫 Connect with me
 
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) (Thay link của bạn vào đây)
-- **Email:** duc.tran2302337@std.ttu.edu.vn
-- **Location:** Tay Ninh, Vietnam 🇻🇳
+- [cite_start]**Location:** Tay Ninh Province, Vietnam 🇻🇳 [cite: 2]
+- [cite_start]**Email:** [tranhuynhduc.2103@gmail.com](mailto:tranhuynhduc.2103@gmail.com) [cite: 2]
+- **Academic Email:** [duc.tran2302337@std.ttu.edu.vn](mailto:duc.tran2302337@std.ttu.edu.vn)
+- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) (Hãy thay link thật của bạn vào đây)
 
 ---
-*"The best way to predict the future is to create it."*
+[cite_start]*"Dedicated to learning quickly and solving complex problems through clean code."* [cite: 6, 13]
